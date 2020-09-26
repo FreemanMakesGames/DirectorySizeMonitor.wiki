@@ -4,7 +4,7 @@ Unreal Engine game projects whose IDE is Visual Studio tend to become unacceptab
 
 ![Image of UE4 use case](https://raw.githubusercontent.com/FreemanMakesGames/DirectorySizeMonitor/master/docs/use_cases/unreal_engine_big_entry_1.jpg)
 
-At a display depth of 1, i.e. the root directory of the project, it's clear that the `.vs` directory is the biggest entry, far larger than others.
+At a display depth of 1, the root directory of the project, it's clear that the `.vs` directory is the biggest entry, far larger than others.
 
 ![Image of UE4 use case](https://raw.githubusercontent.com/FreemanMakesGames/DirectorySizeMonitor/master/docs/use_cases/unreal_engine_big_entry_2.jpg)
 
