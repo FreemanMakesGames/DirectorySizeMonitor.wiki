@@ -13,8 +13,8 @@ At a display depth of 5, it's shown that a directory named `AutoPCH` is taking u
 
 ## Case 2: Analyzing what a Windows update changed
 
-Before a Windows update, I scanned the C drive with a depth of 5, and saved the result. After Windows reboots and finishes the update, I scanned the C drive again, and loaded and compared with the previous result.
+One may wonder what a Windows update changes in the system. Before a Windows update, I scanned the C drive with a depth of 5, and saved the result. After Windows reboots and finishes the update, I scanned the C drive again, and loaded and compared with the previous result.
 
 ![Image of windows update use case](https://raw.githubusercontent.com/FreemanMakesGames/DirectorySizeMonitor/master/docs/use_cases/windows_update.jpg)
 
-At a display depth of 2, it was shown that `C:/Windows/assembly` gained a lot in size during the update.
+At a display depth of 2, it was shown that `C:/Windows/assembly` gained a lot in size during the update. It may very well be the main payload of the update.
